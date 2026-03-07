@@ -1,0 +1,72 @@
+[
+    {
+        "name": "Air Force",
+        "conf": "Mountain West",
+        "rating": 78,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "Akron",
+        "conf": "MAC",
+        "rating": 68,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "Alabama",
+        "conf": "SEC",
+        "rating": 94,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "Appalachian State",
+        "conf": "Sun Belt",
+        "rating": 81,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "Arizona",
+        "conf": "Big 12",
+        "rating": 85,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "Arizona State",
+        "conf": "Big 12",
+        "rating": 79,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "Arkansas",
+        "conf": "SEC",
+        "rating": 82,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "Arkansas State",
+        "conf": "Sun Belt",
+        "rating": 74,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "Army",
+        "conf": "American",
+        "rating": 77,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "Auburn",
+        "conf": "SEC",
+        "rating": 86,
+        "wins": 0,
+        "losses": 0
+    }
+]
