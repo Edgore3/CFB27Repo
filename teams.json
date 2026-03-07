@@ -68,5 +68,887 @@
         "rating": 86,
         "wins": 0,
         "losses": 0
+    },
+    {
+        "name": "Ball State",
+        "conf": "MAC",
+        "rating": 70,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "Baylor",
+        "conf": "Big 12",
+        "rating": 81,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "Boise State",
+        "conf": "Mountain West",
+        "rating": 84,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "Boston College",
+        "conf": "ACC",
+        "rating": 79,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "Bowling Green",
+        "conf": "MAC",
+        "rating": 72,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "Buffalo",
+        "conf": "MAC",
+        "rating": 69,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "BYU",
+        "conf": "Big 12",
+        "rating": 80,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "California",
+        "conf": "ACC",
+        "rating": 79,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "Central Michigan",
+        "conf": "MAC",
+        "rating": 71,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "Charlotte",
+        "conf": "American",
+        "rating": 70,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "Cincinnati",
+        "conf": "Big 12",
+        "rating": 78,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "Clemson",
+        "conf": "ACC",
+        "rating": 90,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "Coastal Carolina",
+        "conf": "Sun Belt",
+        "rating": 76,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "Colorado",
+        "conf": "Big 12",
+        "rating": 82,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "Colorado State",
+        "conf": "Mountain West",
+        "rating": 73,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "Delaware",
+        "conf": "CUSA",
+        "rating": 65,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "Duke",
+        "conf": "ACC",
+        "rating": 81,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "East Carolina",
+        "conf": "American",
+        "rating": 73,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "Eastern Michigan",
+        "conf": "MAC",
+        "rating": 71,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "FIU",
+        "conf": "CUSA",
+        "rating": 68,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "Florida",
+        "conf": "SEC",
+        "rating": 85,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "Florida Atlantic",
+        "conf": "American",
+        "rating": 74,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "Florida State",
+        "conf": "ACC",
+        "rating": 89,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "Fresno State",
+        "conf": "Mountain West",
+        "rating": 80,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "Georgia",
+        "conf": "SEC",
+        "rating": 96,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "Georgia Southern",
+        "conf": "Sun Belt",
+        "rating": 75,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "Georgia State",
+        "conf": "Sun Belt",
+        "rating": 73,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "Georgia Tech",
+        "conf": "ACC",
+        "rating": 80,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "Hawaii",
+        "conf": "Mountain West",
+        "rating": 72,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "Houston",
+        "conf": "Big 12",
+        "rating": 78,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "Illinois",
+        "conf": "Big Ten",
+        "rating": 80,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "Indiana",
+        "conf": "Big Ten",
+        "rating": 83,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "Iowa",
+        "conf": "Big Ten",
+        "rating": 86,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "Iowa State",
+        "conf": "Big 12",
+        "rating": 82,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "Jacksonville State",
+        "conf": "CUSA",
+        "rating": 75,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "James Madison",
+        "conf": "Sun Belt",
+        "rating": 82,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "Kansas",
+        "conf": "Big 12",
+        "rating": 83,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "Kansas State",
+        "conf": "Big 12",
+        "rating": 87,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "Kennesaw State",
+        "conf": "CUSA",
+        "rating": 64,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "Kent State",
+        "conf": "MAC",
+        "rating": 62,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "Kentucky",
+        "conf": "SEC",
+        "rating": 83,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "Liberty",
+        "conf": "CUSA",
+        "rating": 81,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "Louisiana",
+        "conf": "Sun Belt",
+        "rating": 77,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "Louisiana Tech",
+        "conf": "CUSA",
+        "rating": 70,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "Louisville",
+        "conf": "ACC",
+        "rating": 85,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "LSU",
+        "conf": "SEC",
+        "rating": 91,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "Marshall",
+        "conf": "Sun Belt",
+        "rating": 76,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "Maryland",
+        "conf": "Big Ten",
+        "rating": 81,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "Memphis",
+        "conf": "American",
+        "rating": 81,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "Miami (FL)",
+        "conf": "ACC",
+        "rating": 88,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "Miami (OH)",
+        "conf": "MAC",
+        "rating": 76,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "Michigan",
+        "conf": "Big Ten",
+        "rating": 92,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "Michigan State",
+        "conf": "Big Ten",
+        "rating": 80,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "Middle Tennessee",
+        "conf": "CUSA",
+        "rating": 69,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "Minnesota",
+        "conf": "Big Ten",
+        "rating": 81,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "Mississippi State",
+        "conf": "SEC",
+        "rating": 79,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "Missouri",
+        "conf": "SEC",
+        "rating": 89,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "Missouri State",
+        "conf": "CUSA",
+        "rating": 65,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "Navy",
+        "conf": "American",
+        "rating": 74,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "NC State",
+        "conf": "ACC",
+        "rating": 84,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "Nebraska",
+        "conf": "Big Ten",
+        "rating": 82,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "Nevada",
+        "conf": "Mountain West",
+        "rating": 70,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "New Mexico",
+        "conf": "Mountain West",
+        "rating": 68,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "New Mexico State",
+        "conf": "CUSA",
+        "rating": 72,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "North Carolina",
+        "conf": "ACC",
+        "rating": 83,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "North Texas",
+        "conf": "American",
+        "rating": 74,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "Northern Illinois",
+        "conf": "MAC",
+        "rating": 74,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "Northwestern",
+        "conf": "Big Ten",
+        "rating": 77,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "Notre Dame",
+        "conf": "Independent",
+        "rating": 92,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "Ohio",
+        "conf": "MAC",
+        "rating": 75,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "Ohio State",
+        "conf": "Big Ten",
+        "rating": 96,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "Oklahoma",
+        "conf": "SEC",
+        "rating": 90,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "Oklahoma State",
+        "conf": "Big 12",
+        "rating": 85,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "Old Dominion",
+        "conf": "Sun Belt",
+        "rating": 72,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "Ole Miss",
+        "conf": "SEC",
+        "rating": 91,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "Oregon",
+        "conf": "Big Ten",
+        "rating": 94,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "Oregon State",
+        "conf": "Pac-12",
+        "rating": 81,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "Penn State",
+        "conf": "Big Ten",
+        "rating": 92,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "Pittsburgh",
+        "conf": "ACC",
+        "rating": 80,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "Purdue",
+        "conf": "Big Ten",
+        "rating": 76,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "Rice",
+        "conf": "American",
+        "rating": 71,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "Rutgers",
+        "conf": "Big Ten",
+        "rating": 79,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "Sam Houston",
+        "conf": "CUSA",
+        "rating": 70,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "San Diego State",
+        "conf": "Mountain West",
+        "rating": 75,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "San Jose State",
+        "conf": "Mountain West",
+        "rating": 74,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "SMU",
+        "conf": "ACC",
+        "rating": 84,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "South Alabama",
+        "conf": "Sun Belt",
+        "rating": 75,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "South Carolina",
+        "conf": "SEC",
+        "rating": 84,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "South Florida",
+        "conf": "American",
+        "rating": 78,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "Southern Miss",
+        "conf": "Sun Belt",
+        "rating": 70,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "Stanford",
+        "conf": "ACC",
+        "rating": 76,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "Syracuse",
+        "conf": "ACC",
+        "rating": 80,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "TCU",
+        "conf": "Big 12",
+        "rating": 83,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "Temple",
+        "conf": "American",
+        "rating": 67,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "Tennessee",
+        "conf": "SEC",
+        "rating": 91,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "Texas",
+        "conf": "SEC",
+        "rating": 95,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "Texas A&M",
+        "conf": "SEC",
+        "rating": 89,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "Texas State",
+        "conf": "Sun Belt",
+        "rating": 76,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "Texas Tech",
+        "conf": "Big 12",
+        "rating": 81,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "Toledo",
+        "conf": "MAC",
+        "rating": 78,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "Troy",
+        "conf": "Sun Belt",
+        "rating": 78,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "Tulane",
+        "conf": "American",
+        "rating": 82,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "Tulsa",
+        "conf": "American",
+        "rating": 69,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "UAB",
+        "conf": "American",
+        "rating": 71,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "UCF",
+        "conf": "Big 12",
+        "rating": 82,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "UCLA",
+        "conf": "Big Ten",
+        "rating": 81,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "UConn",
+        "conf": "Independent",
+        "rating": 70,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "ULM",
+        "conf": "Sun Belt",
+        "rating": 65,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "UMass",
+        "conf": "Independent",
+        "rating": 66,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "UNLV",
+        "conf": "Mountain West",
+        "rating": 79,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "USC",
+        "conf": "Big Ten",
+        "rating": 88,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "Utah",
+        "conf": "Big 12",
+        "rating": 89,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "Utah State",
+        "conf": "Mountain West",
+        "rating": 73,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "UTEP",
+        "conf": "CUSA",
+        "rating": 66,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "UTSA",
+        "conf": "American",
+        "rating": 79,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "Vanderbilt",
+        "conf": "SEC",
+        "rating": 76,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "Virginia",
+        "conf": "ACC",
+        "rating": 76,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "Virginia Tech",
+        "conf": "ACC",
+        "rating": 83,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "Wake Forest",
+        "conf": "ACC",
+        "rating": 78,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "Washington",
+        "conf": "Big Ten",
+        "rating": 87,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "Washington State",
+        "conf": "Pac-12",
+        "rating": 79,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "West Virginia",
+        "conf": "Big 12",
+        "rating": 82,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "Western Kentucky",
+        "conf": "CUSA",
+        "rating": 76,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "Western Michigan",
+        "conf": "MAC",
+        "rating": 72,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "Wisconsin",
+        "conf": "Big Ten",
+        "rating": 85,
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "Wyoming",
+        "conf": "Mountain West",
+        "rating": 75,
+        "wins": 0,
+        "losses": 0
     }
 ]
